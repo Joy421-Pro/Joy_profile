@@ -11,7 +11,7 @@
 <a href="https://github.com/Joy421-Pro">
   <img src="https://img.shields.io/badge/GitHub-Joy421--Pro-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
 </a>
-<img src="https://img.shields.io/badge/ based_in-Bangladesh-16A34A?style=for-the-badge" alt="Based in Bangladesh" />
+<img src="https://img.shields.io/badge/BASED_IN-BANGLADESH-16A34A?style=for-the-badge" alt="Based in Bangladesh" />
 
 </div>
 
@@ -30,6 +30,14 @@ I love exploring how data, mathematics, and technology can help us understand th
 - 🔭 **Currently exploring:** Statistics, research, programming, and AI
 - 🎯 **Focus:** Learning deeply and building useful things
 
+## 💻 Terminal | System Boot
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2300&pause=650&color=00F5D4&background=0D1117&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=150&lines=%24+initializing+joy.exe...;%3E+Loading+Statistics+Module...;%3E+Research+Mode%3A+ONLINE;%3E+Curiosity+Level%3A+UNLIMITED;%24+ready+to+build+something+useful_%E2%96%8C" alt="Animated terminal boot sequence" />
+
+</div>
+
 ## 🌐 My Website
 
 <div align="center">
@@ -37,7 +45,7 @@ I love exploring how data, mathematics, and technology can help us understand th
 ### ✨ Explore my personal portfolio
 
 <a href="https://joy421-pro.github.io/Joy_profile/">
-  <img src="https://img.shields.io/badge/OPEN_MY_PORTFOLIO-Visit_Now-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Joy's portfolio website" />
+  <img src="https://img.shields.io/badge/OPEN_MY_PORTFOLIO-Visit_Now-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open my portfolio website" />
 </a>
 
 **👉 https://joy421-pro.github.io/Joy_profile/**
@@ -55,13 +63,76 @@ I love exploring how data, mathematics, and technology can help us understand th
 
 ## 🚀 Projects & Ideas
 
-| Project | Description |
-|---|---|
-| **Department Students Community Platform** | A private, student-only space for department students to connect and share academic resources. |
-| **PRO NATION AI** | An AI-powered learning assistant concept. |
-| **Question Bank BD** | A question bank and quiz platform for students. |
-| **Smart Study Planner** | A study-planning and learning-support project. |
-| **Interactive Web Experiments** | Creative experiments using HTML, CSS, and JavaScript. |
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=75&text=01%20%7C%20Community%20Platform&fontSize=17&fontColor=FFFFFF&color=0:071A2E,100:075985&stroke=38BDF8&strokeWidth=2" width="100%" alt="Community Platform neon card header" />
+
+### 🎓 Department Students Community
+
+A private, student-only digital space to connect, discuss, and share academic resources.
+
+<img src="https://img.shields.io/badge/FOCUS-Student_Community-0EA5E9?style=flat-square" alt="Student community" />
+
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=75&text=02%20%7C%20PRO%20NATION%20AI&fontSize=17&fontColor=FFFFFF&color=0:10102E,100:312E81&stroke=A78BFA&strokeWidth=2" width="100%" alt="PRO NATION AI neon card header" />
+
+### 🤖 PRO NATION AI
+
+An AI-powered learning assistant concept for exploring and understanding academic topics.
+
+<img src="https://img.shields.io/badge/FOCUS-AI_Learning-8B5CF6?style=flat-square" alt="AI learning" />
+
+</div>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=75&text=03%20%7C%20Question%20Bank%20BD&fontSize=17&fontColor=FFFFFF&color=0:08251D,100:047857&stroke=34D399&strokeWidth=2" width="100%" alt="Question Bank BD neon card header" />
+
+### 📚 Question Bank BD
+
+A question bank and quiz platform concept for students preparing for academic and admission exams.
+
+<img src="https://img.shields.io/badge/FOCUS-Quiz_&_Learning-10B981?style=flat-square" alt="Quiz and learning" />
+
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=75&text=04%20%7C%20Smart%20Study%20Planner&fontSize=17&fontColor=FFFFFF&color=0:2B1B0B,100:92400E&stroke:FBBF24&strokeWidth=2" width="100%" alt="Smart Study Planner neon card header" />
+
+### 🗓️ Smart Study Planner
+
+A study-planning and learning-support project to help organize study activities.
+
+<img src="https://img.shields.io/badge/FOCUS-Productivity-F59E0B?style=flat-square" alt="Productivity" />
+
+</div>
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ## 🛠️ Technologies
 
